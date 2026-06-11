@@ -5,7 +5,14 @@
       "Bash(mvn -DskipTests compile)",
       "Bash(cmd //c \"D:\\\\claudeCoding\\\\scripts\\\\diff.bat\" cc01 opus 2>&1)",
       "Bash(fi)",
-      "Bash(else echo:*)"
+      "Bash(else echo:*)",
+      "Bash(gh --version)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(echo \"HOME=$HOME\" echo \"APPDATA=$APPDATA\" echo \"XDG_CONFIG_HOME=$XDG_CONFIG_HOME\" echo \"GH_CONFIG_DIR=$GH_CONFIG_DIR\" echo \"GH_TOKEN set? $GH_TOKEN:+yes\" echo \"GITHUB_TOKEN set? $GITHUB_TOKEN:+yes\" echo \"GH_HOST=$GH_HOST\" echo \"--- hosts.yml candidates ---\" ls -la \"$APPDATA/GitHub CLI/hosts.yml\" 2)",
+      "Bash(1 ls:*)",
+      "Bash(1 echo:*)"
     ]
   }
 }

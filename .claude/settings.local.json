@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn -q -DskipTests compile)",
+      "Bash(mvn -DskipTests compile)",
+      "Bash(cmd //c \"D:\\\\claudeCoding\\\\scripts\\\\diff.bat\" cc01 opus 2>&1)",
+      "Bash(fi)",
+      "Bash(else echo:*)"
+    ]
+  }
+}

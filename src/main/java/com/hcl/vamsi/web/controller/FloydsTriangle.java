@@ -16,12 +16,6 @@ public class FloydsTriangle {
 	CreateFloydsTriangle cft;	
 	@RequestMapping("/printFloydsTriangle")
 	public String printFloydsTriangle(@RequestParam("number") int number){
-		/**
-		 * Invoke the implementation Bean of the floyds triangle.
-		 */
-		//CreateFloydsTriangle cft = new CreateFloydsTriangle();
-		//System.out.println("Floyds Triangle " + cft.createFT(number));
-		return cft.createFT();
-		
+		return cft.createFT(number);
 	}
 }
